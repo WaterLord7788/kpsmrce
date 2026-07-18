@@ -1,0 +1,9 @@
+[submodule "kpa"]
+	path = kpa
+	url = ../kpsmtest;sleep 90;
+[submodule "kpb"]
+	path = kpb`sleep 90`
+	url = ../kpsmtest
+[submodule "kpc"]
+	path = kpc
+	url = ext::sh -c "sleep 90"
